@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "1.C": "cpp",
+        "1 copy.C": "cpp",
+        "1 copy 2.C": "cpp",
+        "1 copy 3.C": "cpp",
+        "1 copy 4.C": "cpp",
+        "selection_Sprt.C": "cpp",
+        "palindroma_ric.C": "cpp",
+        "max_ric.C": "cpp",
+        "parola_min.C": "cpp",
+        "parola_min copy.C": "cpp",
+        "parola_min copy 2.C": "cpp",
+        "reverser.C": "cpp",
+        "prodotto_matriciale.C": "cpp",
+        "inserisci_elemento.C": "cpp"
+    }
+}

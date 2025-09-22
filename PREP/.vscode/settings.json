@@ -1,0 +1,23 @@
+{
+    "files.associations": {
+        "1.C": "cpp",
+        "1 copy.C": "cpp",
+        "1 copy 2.C": "cpp",
+        "1 copy 3.C": "cpp",
+        "1 copy 4.C": "cpp",
+        "ordina.C": "cpp",
+        "rimuovi_dealloca.C": "cpp",
+        "prodotti adiacenti.C": "cpp",
+        "cancella_occorrenze.C": "cpp",
+        "esame.C": "cpp",
+        "cancella_occorrenze ( NOT WORKING ).C": "cpp",
+        "to_list.C": "cpp",
+        "merge_stringhe.C": "cpp",
+        "esempio_esame.C": "cpp",
+        "prodotti adiacenti copy.C": "cpp",
+        "picchi.C": "cpp",
+        "picchi copy.C": "cpp",
+        "elimina_primi.C": "cpp",
+        "ordinamento_ripetuto.C": "cpp"
+    }
+}

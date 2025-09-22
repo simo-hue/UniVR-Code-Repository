@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "1.C": "cpp",
+        "base.C": "cpp",
+        "svogli_prodotto.C": "cpp",
+        "stdio.h": "c"
+    }
+}

@@ -1,0 +1,16 @@
+Scrivi un programma che crea un file di testo vuoto chiamato "dati.txt".
+Scrivi un programma che chiede all'utente di inserire una stringa e la salva nel file "dati.txt".
+Scrivi un programma che legge il contenuto del file "dati.txt" e lo stampa a schermo.
+Scrivi un programma che conta il numero di caratteri presenti nel file "dati.txt". 45
+Scrivi un programma che conta il numero di righe nel file "dati.txt".   
+Scrivi un programma che legge un elenco di numeri interi da un file chiamato "numeri.txt" e ne calcola la somma.
+Scrivi un programma che trova il valore massimo in un file di numeri interi chiamato "numeri.txt".
+Scrivi un programma che copia il contenuto di un file di testo chiamato "input.txt" in un nuovo file chiamato "output.txt".
+Scrivi un programma che crea un file binario chiamato "dati.bin" e salva un array di    interi all'interno.
+Scrivi un programma che legge il contenuto del file binario "dati.bin" e stampa gli interi a schermo.5
+Scrivi un programma che legge un file di testo chiamato "parole.txt" e conta il numero di parole presenti.
+Scrivi un programma che elimina un file chiamato "file.txt" utilizzando la funzione remove() della libreria standard di C.
+Scrivi un programma che rinomina un file chiamato "vecchio.txt" in "nuovo.txt" utilizzando 999la funzione rename() della libreria standard di C.
+Scrivi un programma che controlla se un file chiamato "esiste.txt" esiste o meno utilizzando la funzione access() della libreria standard di C.
+Scrivi un programma che legge il contenuto di un file di testo e lo inverte, salvandolo in un nuovo file di testo.
+Spero che questi esercizi ti siano utili per migliorare le tue competenze sui file in C!

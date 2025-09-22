@@ -1,0 +1,6 @@
+ECCO 5 NUMERI PRIMI:
+2
+3
+5
+7
+11

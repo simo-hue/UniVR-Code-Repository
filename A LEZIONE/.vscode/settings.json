@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "svogli_prodotto.C": "cpp",
+        "1 copy 6.C": "cpp",
+        "leggi_file_testo.C": "cpp",
+        "concessionario.C": "cpp",
+        "merge_con_stringhe_dinamiche.C": "cpp",
+        "trova_numeri_primi ( da fixare ).C": "cpp",
+        "vettore_ottimizzato_da_input.C": "cpp"
+    }
+}

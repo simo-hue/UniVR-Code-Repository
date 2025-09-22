@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "1.C": "cpp",
+        "1 copy.C": "cpp",
+        "1 copy 2.C": "cpp",
+        "1 copy 3.C": "cpp",
+        "1 copy 4.C": "cpp",
+        "1 copy 5.C": "cpp",
+        "1 copy 6.C": "cpp",
+        "trova_numeri_primi.C": "cpp",
+        "trova_numeri_primi ( da fixare ).C": "cpp",
+        "vettore_ottimizzato_da_input.C": "cpp",
+        "merge_con_stringhe_dinamiche.C": "cpp",
+        "concessionario.C": "cpp",
+        "leggi_file_testo.C": "cpp"
+    }
+}
